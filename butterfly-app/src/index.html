@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蝴蝶型计算</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="title">蝴蝶型计算</span>
+    <button id="clear-btn" class="link-btn" type="button">清空</button>
+  </header>
+
+  <label class="mode-toggle">
+    <input type="checkbox" id="axis-check" checked>
+    <span>轴对齐 (竖边⊥底边)</span>
+  </label>
+
+  <div class="tip" id="tip">💡 轴对齐模式: 最少 3 项</div>
+
+  <div class="canvas-container" id="canvas-container">
+    <svg id="canvas-svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="inputs-overlay" id="inputs-overlay"></div>
+  </div>
+
+  <div class="info-bar" id="info-bar">滚轮缩放 · 中键拖动 · 单击输入框编辑</div>
+
+  <button id="solve-btn" class="solve-btn" type="button">执行推算</button>
+
+  <div class="status" id="status">数据已清空</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
